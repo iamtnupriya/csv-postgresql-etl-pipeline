@@ -1,5 +1,5 @@
 DB_USER = "postgres"
-DB_PASSWORD = "postgres123"
+DB_PASSWORD = "password"
 DB_HOST = "localhost"
 DB_PORT = "5432"
 DB_NAME = "etl_project"
